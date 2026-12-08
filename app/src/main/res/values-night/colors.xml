@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Background Colors (Dark Mode) -->
+    <color name="screen_background">#0F1715</color>
+    <color name="surface">#1A2824</color>
+    <color name="surface_variant">#243631</color>
+
+    <!-- Text Colors (Dark Mode) -->
+    <color name="text_primary">#E6F1ED</color>
+    <color name="text_secondary">#9EBBB0</color>
+
+    <!-- Utility Colors (Dark Mode) -->
+    <color name="outline">#2D453E</color>
+
+</resources>

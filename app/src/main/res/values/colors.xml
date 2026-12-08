@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Colors -->
+    <color name="forest_green">#064E3B</color>
+    <color name="emerald">#059669</color>
+    <color name="light_emerald">#D1FAE5</color>
+    <color name="gold">#D9A441</color>
+
+    <!-- Background Colors -->
+    <color name="screen_background">#F4F7F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#E8F0EB</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#18332B</color>
+    <color name="text_secondary">#687A73</color>
+
+    <!-- Utility Colors -->
+    <color name="outline">#D5E1DA</color>
+    <color name="success">#16A34A</color>
+    <color name="error">#DC2626</color>
+
+    <!-- Default Android Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+</resources>
